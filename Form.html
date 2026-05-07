@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Management</title>
+    <style>
+        body {
+            font-family: Arial;
+            display: flex;
+            justify-content: space-around;
+            padding: 30px;
+        }
+        .bg{
+            background-color: skyblue;
+        }
+        .Bor{
+            border: 5px Solid black;
+            width: 300px;
+            text-align: center;
+            text-decoration: underline
+        }
+        .list-box {
+            width: 200px;
+            height: 300px;
+            padding: 10px;
+            overflow-y: auto;
+        }
+        .B2{
+            background-color: white;
+            border-radius: 5px;
+            border-color: blue;
+        }
+        .form-box{
+        
+            width: max-content
+        }
+        .form-box input {
+            display: block;
+            margin: 10px 0;
+            padding: 5px;
+            width: 200px;
+        }
+        .form-box input:nth-child(2),
+        .form-box input:nth-child(3) {
+            border: 2px solid green;
+        }
+        .form-box input:nth-child(4) {
+            border: 2px solid blue;
+        }
+        button {
+            padding: 10px 5px;
+            margin: 0px;
+            border-radius: 10px;
+            border: 2px solid red;
+            background: orange;
+            color: white;
+            cursor: pointer;
+        }
+        .info {
+            width: 200px;
+            height: 100px;
+            color: blue;
+            background-color: white;
+            border: 5px solid black;
+            text-align: center;
+        }
+        li {
+            cursor: pointer;
+        }
+        label{
+            text-decoration: underline;
+            -webkit-text-size-adjust: auto;
+        }
+    </style>
+</head>
+<body class="bg">
+    <div class="Bor">
+        <h3>List of Students</h3>
+        <div class="list-box">
+            <ul id="studentList"></ul>
+        </div>
+    </div>
+    <div class="form-box" class="Bor">
+        <label>Enter Name:</label>
+        <input type="text" id="name">
+        <label>Enter Address:</label>
+        <input type="text" id="address">
+        <label>Enter Batch:</label>
+        <input type="text" id="batch">
+        <button onclick="addStudent()">Add New Record</button>
+        <button onclick="deleteStudent()">Delete Record</button>
+    </div>
+    <div class="info">
+        <p>Total Students: <span id="totalCount">0</span></p>
+        <p>Batch B002 Count: <span id="b002Count">0</span></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
